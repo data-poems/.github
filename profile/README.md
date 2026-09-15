@@ -1,41 +1,38 @@
 # Data Poems
 
-Data visualizations built as visual experiences, not charts. Dark backgrounds, full-viewport canvases, and a conviction that information becomes memorable when it is felt before it is understood.
+Stories I like to tell with numbers.
 
-**Live site:** [datapoems.io](https://datapoems.io) · [dr.eamer.dev/datavis](https://dr.eamer.dev/datavis/)
+[![Explore the work](https://img.shields.io/badge/Explore_the_work-Visit-2563eb?style=flat-square)](https://datapoems.io) [![Public repositories](https://img.shields.io/badge/GitHub-Public_repositories-181717?style=flat-square&logo=github)](https://github.com/data-poems?tab=repositories)
 
-## What lives here
+## Start here
 
-Roughly forty visualizations across a handful of categories, each its own repo.
+I use data as creative material: trade becomes motion, temperature becomes a field of particles, and the solar system becomes a place to wander. The live collection is at [datapoems.io](https://datapoems.io).
 
-### Flagship pieces
+## Selected work
 
-- **[poems](https://github.com/data-poems/poems)** — the core tree. 35+ immersive, full-viewport pieces spanning trade flows, language families, planetary events, and human histories.
-- **[flow](https://github.com/data-poems/flow)** — six views of global trade, from hierarchical edge bundling through curl-noise particle fields.
-- **[language](https://github.com/data-poems/language)** — 7,370 of the world's languages, plotted as circular dendrograms, force-directed constellations, and temporal trees.
-- **[cosmic-clock](https://github.com/data-poems/cosmic-clock)** — multi-scale time visualization with 24 themes and celestial events.
-- **[silence](https://github.com/data-poems/silence)** — ~7,000 languages plotted by geography and endangerment. Safe languages glow steady, endangered ones flicker, extinct ones fade to dark.
-- **[orrery](https://github.com/data-poems/orrery)** — Earth to the Oort Cloud. 41,000 stars, 88 constellations, real astronomical data, live feeds.
+| Project | Explore |
+| --- | --- |
+| [Orrery](https://github.com/data-poems/orrery) | The solar system, stars, and constellations. [Open the sky](https://orrery.solar). |
+| [Flow](https://github.com/data-poems/flow) | Global trade through several visual forms. |
+| [Strangely Attractive](https://github.com/data-poems/attractive) | A playground for mathematical strange attractors. |
+| [Cosmic Clock](https://github.com/data-poems/cosmic-clock) | Time at scales beyond the wall clock. |
+| [Fuse](https://github.com/data-poems/fuse) | Temperature anomalies drawn as particles. |
+| [Keep Up](https://github.com/data-poems/keep-up) | County-level rent burden. |
 
-### Smaller vignettes
+## Data to work with
 
-`forget-me-not` (war casualties as a poppy field) · `fuse` (temperature anomalies, 1880–present) · `keep-up` (county-level rent burden) · `keep-looking` (UFO radar) · `whos-there` (ghost accounts) · `souls` (16,382 Joshua Project people groups) · `quirky` (cheese taxonomy, haunted constellations, UFO sightings by moon phase) · `inequality-atlas` · `healthcare-deserts` · `spending` · `retail` · `dowjones` · `olympics` · `datacenters` · `movie-reviews` · `strange-places` · `one-year` · `live-earth` · `air` · `aurora` · `bigfoot` · `bioluminescence` · `desert` · `attractive` (mathematical strange attractors as a playground).
+[Etymology Atlas](https://github.com/data-poems/etymology-atlas) connects word histories across languages. [US Disasters](https://github.com/data-poems/dataset-us-disasters) brings together records from government sources. [US Inequality](https://github.com/data-poems/us-inequality-dataset) collects county-level measures for comparison.
 
-### Datasets
+Read each dataset's provenance, license, and limitations before reusing it. A visualization is an interpretation of its source, and a striking pattern still needs a careful explanation.
 
-Published data that backs the poems, open for others to use:
+## How I approach it
 
-- **[bluesky-alt-text](https://github.com/data-poems/bluesky-alt-text)** — 279K image + alt-text pairs from 489 validated Bluesky accounts.
-- **[bsky-firehose-anonymized-dec-2025](https://github.com/data-poems/bsky-firehose-anonymized-dec-2025)** — anonymized Bluesky firehose for December 2025.
-- **[dataset-us-disasters](https://github.com/data-poems/dataset-us-disasters)** — 48,592 disaster events across four US government sources (NTSB, NOAA, USGS, and plane crashes).
-- **[data_trove](https://github.com/data-poems/data_trove)** — 200+ curated datasets with interactive browsing.
+I favor full-screen scenes, restrained controls, and typography that leaves room for the data. Interaction should reveal something: a relationship, an outlier, a different sense of scale. Beauty earns its place when it helps someone stay curious.
 
-## Aesthetic
+For a bug or an idea about a particular piece, use its repository's issue tracker.
 
-Every poem lives at `#050505` or darker. Full-viewport canvas, no chrome until asked. JetBrains Mono for data, Inter for UI, Cormorant Garamond for display titles; prints use Atkinson Hyperlegible (designed by the Braille Institute for low-vision accessibility) so labels remain legible at any scale. Touch-first interaction — everything works on a phone held in one hand.
+## Around here
 
-The design guide is in [`poems/STYLE_GUIDE.md`](https://github.com/data-poems/poems/blob/master/STYLE_GUIDE.md); the print-production workflow is in [`poems/PRINT_GUIDE.md`](https://github.com/data-poems/poems/blob/master/PRINT_GUIDE.md).
+[Luke Steuber](https://github.com/lukeslp) · [Data Poems](https://github.com/data-poems) · [Ambient Time](https://github.com/ambient-time) · [Actually Useful AI](https://github.com/actually-useful-ai) · [One Impossible Thing](https://github.com/one-impossible-thing)
 
-## Who
-
-By [Luke Steuber](https://github.com/lukeslp) — speech-language pathologist, linguist, and maker of communication tools. Contact at luke@lukesteuber.com or [@lukesteuber.com on Bluesky](https://bsky.app/profile/lukesteuber.com).
+Made by [Luke Steuber](https://lukesteuber.com). Questions or collaboration: [luke@lukesteuber.com](mailto:luke@lukesteuber.com).
