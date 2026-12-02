@@ -2,7 +2,7 @@
 
 Stories I like to tell with numbers.
 
-[![Explore the work](https://img.shields.io/badge/Explore_the_work-Visit-2563eb?style=flat-square)](https://datapoems.io) [![Public repositories](https://img.shields.io/badge/GitHub-Public_repositories-181717?style=flat-square&logo=github)](https://github.com/data-poems?tab=repositories)
+[Explore the work](https://datapoems.io) · [Public repositories](https://github.com/data-poems?tab=repositories)
 
 ## Start here
 
@@ -35,4 +35,6 @@ For a bug or an idea about a particular piece, use its repository's issue tracke
 
 [Luke Steuber](https://github.com/lukeslp) · [Data Poems](https://github.com/data-poems) · [Ambient Time](https://github.com/ambient-time) · [Actually Useful AI](https://github.com/actually-useful-ai) · [One Impossible Thing](https://github.com/one-impossible-thing)
 
-Made by [Luke Steuber](https://lukesteuber.com). Questions or collaboration: [luke@lukesteuber.com](mailto:luke@lukesteuber.com).
+Questions or collaboration: [luke@lukesteuber.com](mailto:luke@lukesteuber.com).
+
+Profile content is available under the [MIT License](../LICENSE).
