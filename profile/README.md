@@ -37,4 +37,4 @@ For a bug or an idea about a particular piece, use its repository's issue tracke
 
 Questions or collaboration: [luke@lukesteuber.com](mailto:luke@lukesteuber.com).
 
-Profile content is available under the [MIT License](../LICENSE).
+Profile content is available under the [MIT License](https://github.com/data-poems/.github/blob/main/LICENSE).
